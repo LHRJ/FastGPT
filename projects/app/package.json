@@ -3,7 +3,7 @@
   "version": "4.14.16",
   "private": false,
   "scripts": {
-    "dev": "NODE_OPTIONS='--max-old-space-size=8192' pnpm run build:workers && next dev",
+    "dev": "cross-env NODE_OPTIONS='--max-old-space-size=8192' pnpm run build:workers && next dev",
     "build": "pnpm run build:workers && next build --debug",
     "build:webpack": "pnpm run build:workers && next build --webpack --debug",
     "analyze": "next experimental-analyze",
@@ -107,6 +107,7 @@
     "@types/request-ip": "catalog:",
     "@typescript-eslint/eslint-plugin": "catalog:",
     "@typescript-eslint/parser": "catalog:",
+    "cross-env": "^10.1.0",
     "eslint": "catalog:",
     "eslint-config-next": "catalog:",
     "tailwindcss": "^3",
